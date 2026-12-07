@@ -611,5 +611,28 @@
   "st": "MISSED",
   "R": 0,
   "t2": 1796600700000
+ },
+ {
+  "id": "1796660664557-kcj0",
+  "t": 1796660664557,
+  "name": "XAU/USD",
+  "tf": "15m",
+  "sig": "BUY",
+  "type": "MARKET",
+  "entry": 3758.52564,
+  "sl": 3744.8530739999997,
+  "tp1": 3782.60365,
+  "tp2": 3799.543338,
+  "rr": 1.7610454394588493,
+  "score": 4,
+  "d": 2,
+  "src": "Twelve Data",
+  "top": [
+   "HTF (4h) Market Structure: Bullish — HH + HL, үлкен тренд жоғары.",
+   "Sell-side Liquidity Sweep: баға 3755.16 төменгі liquidity-ді алып, жоғары қайтты — Bullish сигнал.",
+   "Discount аймағында (15%) — Buy үшін қолайлы баға."
+  ],
+  "st": "OPEN",
+  "R": 0
  }
 ]
