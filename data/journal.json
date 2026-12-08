@@ -655,7 +655,8 @@
    "HTF (4h) Market Structure: Bullish — HH + HL, үлкен тренд жоғары.",
    "Sell-side Liquidity Sweep: баға 3783.39 төменгі liquidity-ді алып, жоғары қайтты — Bullish сигнал."
   ],
-  "st": "PENDING",
-  "R": 0
+  "st": "MISSED",
+  "R": 0,
+  "t2": 1796708700000
  }
 ]
