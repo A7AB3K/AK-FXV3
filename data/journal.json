@@ -751,7 +751,8 @@
    "Sell-side Liquidity Sweep: баға 46890.22 төменгі liquidity-ді алып, жоғары қайтты — Bullish сигнал.",
    "Order Flow: баға түсті, бірақ Cumulative Delta оң — Bullish divergence (нақты taker buy/sell)."
   ],
-  "st": "OPEN",
-  "R": 0
+  "st": "LOSS",
+  "R": -1,
+  "t2": 1797700500000
  }
 ]
