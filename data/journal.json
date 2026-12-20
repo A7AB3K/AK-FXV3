@@ -799,6 +799,30 @@
    "Sell-side Liquidity Sweep: баға 46661.01 төменгі liquidity-ді алып, жоғары қайтты — Bullish сигнал.",
    "LTF (15m) құрылым Bullish."
   ],
+  "st": "LOSS",
+  "R": -1,
+  "t2": 1797757200000
+ },
+ {
+  "id": "1797777938746-fclv",
+  "t": 1797777938746,
+  "name": "BTC/USDT",
+  "tf": "15m",
+  "sig": "BUY",
+  "type": "MARKET",
+  "entry": 46319.47,
+  "sl": 45828.70892857143,
+  "tp1": 47079.2,
+  "tp2": 47791.75321428571,
+  "rr": 1.548064922485555,
+  "score": 5,
+  "d": 2,
+  "src": "Binance",
+  "top": [
+   "HTF (4h) Market Structure: Bullish — HH + HL, үлкен тренд жоғары.",
+   "Sell-side Liquidity Sweep: баға 46661.01 төменгі liquidity-ді алып, жоғары қайтты — Bullish сигнал.",
+   "Discount аймағында (27%) — Buy үшін қолайлы баға."
+  ],
   "st": "OPEN",
   "R": 0
  }
