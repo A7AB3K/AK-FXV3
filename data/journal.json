@@ -775,7 +775,31 @@
    "Sell-side Liquidity Sweep: баға 46803.94 төменгі liquidity-ді алып, жоғары қайтты — Bullish сигнал.",
    "Discount аймағында (26%) — Buy үшін қолайлы баға."
   ],
-  "st": "PENDING",
+  "st": "LOSS",
+  "R": -1,
+  "t2": 1797735600000
+ },
+ {
+  "id": "1797755131363-nz23",
+  "t": 1797755131363,
+  "name": "BTC/USDT",
+  "tf": "15m",
+  "sig": "BUY",
+  "type": "MARKET",
+  "entry": 46546.15,
+  "sl": 46385.23942857143,
+  "tp1": 47079.2,
+  "tp2": 47320.56585714286,
+  "rr": 3.312709632857264,
+  "score": 7,
+  "d": 2,
+  "src": "Binance",
+  "top": [
+   "HTF (4h) Market Structure: Bullish — HH + HL, үлкен тренд жоғары.",
+   "Sell-side Liquidity Sweep: баға 46661.01 төменгі liquidity-ді алып, жоғары қайтты — Bullish сигнал.",
+   "LTF (15m) құрылым Bullish."
+  ],
+  "st": "OPEN",
   "R": 0
  }
 ]
