@@ -895,6 +895,30 @@
    "Sell-side Liquidity Sweep: баға 46936.86 төменгі liquidity-ді алып, жоғары қайтты — Bullish сигнал.",
    "Order Flow: баға түсті, бірақ Cumulative Delta оң — Bullish divergence (нақты taker buy/sell)."
   ],
+  "st": "MISSED",
+  "R": 0,
+  "t2": 1798074000000
+ },
+ {
+  "id": "1798096448031-5crr",
+  "t": 1798096448031,
+  "name": "BTC/USDT",
+  "tf": "15m",
+  "sig": "BUY",
+  "type": "LIMIT",
+  "entry": 47507.05,
+  "sl": 47294.5,
+  "tp1": 47987.9,
+  "tp2": 48144.700000000004,
+  "rr": 2.2622912255939647,
+  "score": 3,
+  "d": 2,
+  "src": "Binance",
+  "top": [
+   "HTF (4h) Market Structure: Bullish — HH + HL, үлкен тренд жоғары.",
+   "LTF (15m) құрылым Bullish.",
+   "Төменде Bullish FVG бар (47268.95–47363.11) — қолдау аймағы."
+  ],
   "st": "PENDING",
   "R": 0
  }
