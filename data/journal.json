@@ -967,7 +967,8 @@
    "Sell-side Liquidity Sweep: баға 49402.38 төменгі liquidity-ді алып, жоғары қайтты — Bullish сигнал.",
    "BOS bullish: баға соңғы swing деңгейін жоғары бұзды — тренд жалғасуы."
   ],
-  "st": "PENDING",
-  "R": 0
+  "st": "LOSS",
+  "R": -1,
+  "t2": 1798315200000
  }
 ]
