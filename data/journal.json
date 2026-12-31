@@ -1042,5 +1042,28 @@
   "st": "MISSED",
   "R": 0,
   "t2": 1798674300000
+ },
+ {
+  "id": "1798718606276-dq2o",
+  "t": 1798718606276,
+  "name": "BTC/USDT",
+  "tf": "15m",
+  "sig": "BUY",
+  "type": "LIMIT",
+  "entry": 50422.6,
+  "sl": 50153.15482142857,
+  "tp1": 51157.16,
+  "tp2": 51230.93553571428,
+  "rr": 2.726194634079462,
+  "score": 3,
+  "d": 2,
+  "src": "Binance",
+  "top": [
+   "HTF (4h) Market Structure: Bullish — HH + HL, үлкен тренд жоғары.",
+   "Sell-side Liquidity Sweep: баға 50771.47 төменгі liquidity-ді алып, жоғары қайтты — Bullish сигнал.",
+   "Order Flow: баға түсті, бірақ Cumulative Delta оң — Bullish divergence (нақты taker buy/sell)."
+  ],
+  "st": "PENDING",
+  "R": 0
  }
 ]
